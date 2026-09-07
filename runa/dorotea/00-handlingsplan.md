@@ -1,8 +1,9 @@
 # Handlingsplan — färdigställa köp och lagfart (Dorotea)
 
-**Status:** Undertecknat **22 augusti 2026**. Original scannade.  
-**Nästa steg:** Sök lagfart när Runa är hemma igen (senast ca **22 november 2026**).  
-**Utgångsläge:** Hela köpeskillingen är betald. Nycklar överlämnade. Handlingarna är undertecknade.
+**Status:** Lagfartsansökan inskickad **6 september 2026**. Väntar på Lantmäteriet.  
+**Nästa steg:** Betala faktura (ca **8 325 kr**) och vänta på lagfartsbeslut. Parallellt: försäkring If (tom **1 oktober 2026**).  
+**Utgångsläge:** Hela köpeskillingen är betald. Nycklar överlämnade. Handlingarna är undertecknade.  
+**Ärende:** [`ansokan.pdf`](ansokan.pdf) — **D-2026-00322287** · inskrivningsdag **2026-09-07**
 
 Vid underskrift rättades försäkringsbolag manuellt till **If** (mallarna hade Länsförsäkringar efter säljarens svar).
 
@@ -17,7 +18,7 @@ Vid underskrift rättades försäkringsbolag manuellt till **If** (mallarna hade
 | 2 | Fyll i mallarna 01–06 i repot | [x] |
 | 3 | PDF + granskning med säljaren | [x] |
 | 4 | Underskrift (samma möte) | [x] 22 aug 2026 |
-| 5 | Lagfart hos Lantmäteriet | [ ] när Runa är hemma · senast ca 22 nov 2026 |
+| 5 | Lagfart hos Lantmäteriet | [~] inskickad 6 sep · D-2026-00322287 · väntar beslut |
 | 6 | Efterarbete (försäkring, el, deklaration) | [ ] If gäller tom 1 okt 2026 |
 
 ---
@@ -123,18 +124,25 @@ Genomförd **22 augusti 2026** i Rimbo.
 
 ## Fas 5 — Lagfart (inom 3 månader)
 
-**Görs när Runa är hemma igen.** Ansökan ska stå i hennes namn.  
-Tidsfrist: inom tre månader från köpet → senast ca **22 november 2026**.
+Inskickad via e-tjänsten **6 september 2026** i Runas namn.  
+Kopia: [`ansokan.pdf`](ansokan.pdf).
 
-E-tjänst: [Lantmäteriet — ansök om inskrivningsåtgärd](https://dafi.lantmateriet.se/sv/login) (BankID).  
-Bifoga scannade original (JPG/PNG/PDF). Skicka inget per post om e-tjänsten används.  
-Om någon annan än Runa skickar in: **fullmakt** krävs.
+| Fält | Värde |
+|------|-------|
+| Ärendenummer | **D-2026-00322287** |
+| Inskrivningsdag | 2026-09-07 |
+| Fastighet | DOROTEA TVÄRSELE 1:11 |
+| Överlåtare | Stig Åke Skoglund, andel 1/1 |
+| Sökande | Runa Kristina Brar, andel 1/1 |
+| Bifogat | Köpebrev + köpekontrakt (bestyrkta elektroniska kopior) |
+| Fakturamottagare | Gullunge 204, 762 92 Rimbo (enligt ansökan) |
 
-1. [ ] Ansök via Lantmäteriet i köparens namn
-2. [ ] Bifoga fångeshandling (köpebrev + köpekontrakt) — scannade original
-3. [ ] Betala expeditionsavgift 825 kr + stämpelskatt 7 500 kr = **8 325 kr**
-4. [ ] Spara diarienummer; besvara kompletteringar
-5. [ ] Arkivera lagfartsbeslut / lagfartsbevis
+1. [x] Ansök via Lantmäteriet i köparens namn
+2. [x] Bifoga fångeshandling (köpebrev + köpekontrakt) — scannade original
+3. [ ] Betala expeditionsavgift 825 kr + stämpelskatt 7 500 kr = **8 325 kr** *(faktura kommer)*
+4. [x] Spara ärendenummer D-2026-00322287
+5. [ ] Besvara ev. kompletteringar
+6. [ ] Arkivera lagfartsbeslut / lagfartsbevis
 
 Se detaljer i `06-checklista-lagfart.md`.
 

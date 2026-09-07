@@ -2,7 +2,7 @@
 
 Fyll i här först. Samma värden ska sedan speglas i dokumenten 01–06.
 
-**Senast uppdaterad:** 2026-08-30 (undertecknat; försäkring rättad till If; original scannade)
+**Senast uppdaterad:** 2026-09-06 (lagfartsansökan inskickad; D-2026-00322287)
 
 ---
 
@@ -90,6 +90,9 @@ Fyll i här först. Samma värden ska sedan speglas i dokumenten 01–06.
 | Stämpelskatt 1,5 % | 7 500 |
 | Expeditionsavgift | 825 |
 | **Summa lagfart** | **8 325** |
+| Ärendenummer | D-2026-00322287 |
+| Inskrivningsdag | 2026-09-07 |
+| Inskickad | 2026-09-06 |
 
 ---
 

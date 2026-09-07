@@ -19,12 +19,12 @@ Ansökan görs hos **Lantmäteriet**: [lantmateriet.se](https://www.lantmateriet
 - [x] Kvitto på erlagd köpeskilling undertecknat
 - [x] Överlämnandeprotokoll undertecknat
 - [x] Inventarieförteckning undertecknad
-- [ ] Fastighetsbeteckning kontrollerad (exakt enligt register / säljarens uppgifter)
-- [ ] Köparens personnummer och adress korrekta
-- [ ] Säljarens personnummer korrekt
-- [ ] Köpeskilling densamma i kontrakt, köpebrev och kvitto
-- [ ] Tillträdesdag densamma i kontrakt, köpebrev och överlämnandeprotokoll
-- [ ] Taxeringsvärde känt (se beräkning nedan)
+- [x] Fastighetsbeteckning kontrollerad (exakt enligt register / säljarens uppgifter)
+- [x] Köparens personnummer och adress korrekta
+- [x] Säljarens personnummer korrekt
+- [x] Köpeskilling densamma i kontrakt, köpebrev och kvitto
+- [x] Tillträdesdag densamma i kontrakt, köpebrev och överlämnandeprotokoll
+- [x] Taxeringsvärde känt (se beräkning nedan)
 - [ ] Kontoutdrag / betalningsbevis arkiverat som stöd
 
 ---
@@ -66,8 +66,8 @@ Kontrollera om något undantag från stämpelskatt kan vara tillämpligt (ovanli
 
 ## C. Vad som skickas / lämnas in
 
-- [ ] Ifylld **ansökan om lagfart** (e-tjänst eller blankett) i köparens namn
-- [ ] **Fångeshandling:** köpebrev (rekommenderas) och/eller köpekontrakt — följ Lantmäteriets anvisning för original vs kopia
+- [x] Ifylld **ansökan om lagfart** (e-tjänst) i köparens namn — [`ansokan.pdf`](ansokan.pdf)
+- [x] **Fångeshandling:** köpebrev + köpekontrakt (bestyrkta elektroniska kopior)
 - [ ] Fullmakt, om någon annan än köparen ansöker i dennes namn
 - [ ] Övriga handlingar som Lantmäteriet begär i det enskilda fallet
 
@@ -77,7 +77,7 @@ Kontrollera om något undantag från stämpelskatt kan vara tillämpligt (ovanli
 
 ## D. Efter ansökan (Lantmäteriet)
 
-- [ ] Bekräftelse / diarienummer mottagen — anteckna: `[DIARIENUMMER]`
+- [x] Bekräftelse / ärendenummer mottagen — **D-2026-00322287** (inskrivningsdag 2026-09-07)
 - [ ] Eventuella kompletteringskrav besvarade
 - [ ] Lagfartsbeslut mottaget — datum: `[DATUM]`
 - [ ] Nytt lagfartsbevis sparat tillsammans med övriga köpehandlingar
@@ -138,8 +138,9 @@ Görs parallellt med eller direkt efter lagfartsansökan:
 ## Anteckningar
 
 ```
-Diarienummer:
-Datum för inlämning:
-Kontaktpersoner:
-Övrigt:
+Ärendenummer: D-2026-00322287
+Inskrivningsdag: 2026-09-07
+Datum för inlämning: 2026-09-06
+Kontaktpersoner: Runa Kristina Brar
+Övrigt: Fakturaadress i ansökan Gullunge 204 (kontrakt anger Gullunge 187)
 ```
