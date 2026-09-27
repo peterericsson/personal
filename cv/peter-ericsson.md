@@ -3,7 +3,7 @@
 ![Porträtt](portrait.jpg)
 
 076-777 9776  
-[peter.ericsson@rabbiteye.se](mailto:peter.ericsson@rabbiteye.se)
+[peter@rabbiteye.se](mailto:peter@rabbiteye.se)
 
 ## Profil
 
