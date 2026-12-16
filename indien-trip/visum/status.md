@@ -1,8 +1,10 @@
 # Visumstatus
 
+> **Äldre dokument.** Gäller läget 7 november 2026, två dagar innan visumen beviljades. Aktuell checklista: [../avresa-checklista.md](../avresa-checklista.md) (14 december 2026). Alla tre visumen är **beviljade och kontrollerade** – ETA-PDF:erna ligger i den här mappen: `I001V7632F26_ETA.pdf` (Runa), `I001V7637E26_ETA.pdf` (Amrit), `I001V763C926_ETA.pdf` (Max).
+
 Uppdaterad 7 november 2026.
 
-Resan: Stockholm 24 december 2026, landning Mumbai 25 december 15:40, Mumbai–Colombo 10 mars 2027, bröllop 24 mars, Colombo–Stockholm 7 april 2027.
+Resan: Stockholm 24 december 2026, landning Mumbai 25 december 11:40 (enligt biljetten i `tickets/`), Mumbai–Colombo 10 mars 2027, bröllop 24 mars, Colombo–Stockholm 7 april 2027.
 
 Indien söks nu på [indianvisaonline.gov.in/evisa](https://indianvisaonline.gov.in/evisa/). Sri Lanka-ETA söks i januari på [eta.gov.lk](https://www.eta.gov.lk/slvisa/).
 
