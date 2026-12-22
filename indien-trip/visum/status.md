@@ -4,7 +4,7 @@
 
 Uppdaterad 7 november 2026.
 
-Resan: Stockholm 24 december 2026, landning Mumbai 25 december 11:40 (enligt biljetten i `tickets/`), Mumbai–Colombo 10 mars 2027, bröllop 24 mars, Colombo–Stockholm 7 april 2027.
+Resan: Stockholm 24 december 2026, landning Mumbai 25 december 11:40 (bokning 9JV49A), Mumbai–Colombo 11 mars 2027 05:20 (bokning 9Z93PV), bröllop 24 mars, Colombo–Stockholm 6 april 2027 (bokas i januari). Se `tickets/`.
 
 Indien söks nu på [indianvisaonline.gov.in/evisa](https://indianvisaonline.gov.in/evisa/). Sri Lanka-ETA söks i januari på [eta.gov.lk](https://www.eta.gov.lk/slvisa/).
 
@@ -17,6 +17,8 @@ Indien söks nu på [indianvisaonline.gov.in/evisa](https://indianvisaonline.gov
 | Max Brar | Ska betalas | Ärendenummer `I001V763C926`. Avgift 40 USD. Betala via Axis Bank. Väntar därefter på status GRANTED. |
 
 ## Kvar innan avresa
+
+> Historisk lista från 7 november. Gäller inte längre – se [../avresa-checklista.md](../avresa-checklista.md).
 
 - Kolla att Runas ansökan `I001V7632F26` får status GRANTED. Spara PDF:en.
 - Betala Amrits ansökan `I001V7637E26`, 40 USD, via Axis Bank. Betala bara en gång. Kolla sedan att statusen blir GRANTED.

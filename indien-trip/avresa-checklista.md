@@ -1,26 +1,26 @@
 # Avresa 24 december 2026 – allt ska vara klart
 
-**Resenärer:** Runa Kristina Brar (84 år), Amrit Ingeborg Brar, Max Anup Singh Brar
-**Resa:** Stockholm Arlanda 24 dec 15:00 → London Heathrow → Mumbai 25 dec 11:40 (enkelbiljett, bokning 9JV49A) · Mumbai → Colombo 10 mar 2027 · bröllop 24 mar · Colombo → Stockholm 7 apr 2027. **105 dagar.**
+**Resenärer:** Runa Kristina Brar, Amrit Ingeborg Brar, Max Anup Singh Brar
+**Resa:** Stockholm Arlanda 24 dec 15:00 → London Heathrow → Mumbai 25 dec 11:40 (enkelbiljett, bokning 9JV49A) · Mumbai → Colombo 11 mar 2027 05:20–07:55 (AI2278, bokning 9Z93PV) · bröllop 24 mar · Colombo → Stockholm 6 apr 2027 (bokas i januari av Peter från Sverige). **104 dagar.**
 **Den här filen:** mastern för dig som håller i trådarna. Resenärernas utskrift ligger i [resepack.md](resepack.md).
-**Uppdaterad:** 14 december 2026. `visum/status.md` är från 7 november och är äldre – den här filen gäller.
+**Uppdaterad:** 22 december 2026. `visum/status.md` är från 7 november och är äldre – den här filen gäller.
 
 ---
 
-## 0. Läget i ett ögonkast
+## 0. Läget i ett ögonkast (22 december)
 
-| Område | Läge 14 dec | Vad som måste göras | Klart senast |
+| Område | Läge 22 dec | Vad som måste göras | Klart senast |
 |---|---|---|---|
 | Flyg Stockholm → Mumbai | **Bokat** – BA779 + AI130, landar 25 dec 11:40 | — | klart |
-| Indiska visum, 3 st | **Klara** – GRANTED 9 nov, ETA-PDF:erna ligger i `visum/` | Skriv ut i färg, två exemplar per person | **17 dec** |
-| **Utresa från Indien** | **Saknas** | Boka Mumbai → Colombo | **16 dec** |
-| **Hemresa från Sri Lanka** | **Saknas** | Boka Colombo → Stockholm 7 apr | **16 dec** |
-| Sri Lanka-ETA | Ej sökt | Sök för alla tre | 1 mars (tidigast 1 feb) |
-| Reseförsäkring | Ej tecknad enligt status.md | ERV Plus, 24 dec – 7 apr, 3 personer | **17 dec** |
-| Boende första nätterna i Mumbai | Okänt | Boka + skriv ner adress och telefon | 18 dec |
+| Indiska visum, 3 st | **Klara** – GRANTED 9 nov, ETA-PDF:erna ligger i `visum/` | Skriv ut i färg, två exemplar per person | **omgående** |
+| Utresa från Indien | **Bokad** – AI2278 11 mars 05:20, landar Colombo 07:55 | — | klart |
+| Hemresa från Sri Lanka | **Planerad** – bokas i januari 2027 av Peter från Sverige, 6 april | — | **före 1 feb** |
+| Sri Lanka-ETA | Ej sökt | Sök när hemresan är bokad (1 feb–1 mars) | 1 mars |
+| Reseförsäkring | Runa: Folksam-resebevis finns, förlängning betalas 22 dec. Amrit & Runa: Folksam hemförsäkring + extra resedagar. Max: oklart – ordnar sitt eget. | Betala Runas förlängning 22 dec; kontrollera att förlängningarna täcker till minst 6 april | **22 dec** |
+| Boende i Panchgani | Hämtas på Mumbais flygplats, åker direkt till Panchgani | Fyll i adress och telefon | **idag** |
 | Indiens e-Arrival card | Görs 72 h före landning | Fyll i för alla tre | 23 dec |
 
-> **Det viktigaste just nu:** de reser in i Indien utan biljett ut ur Indien. Det är den enda punkten som kan stoppa dem redan vid incheckningen i Stockholm på julafton.
+> **Det viktigaste just nu:** betala Runas förlängning idag 22 december, och kontrollera att Amrits och Max förlängningar täcker hela resan till 6 april. Därefter: e-Arrival card (från 22 dec kl 07:10) och att ETA-utskrifterna är klara.
 
 ---
 
@@ -33,8 +33,9 @@ Jag har gått igenom `/indien-trip`:
 - `visum/I001V7632F26_ETA.pdf` (Runa), `visum/I001V7637E26_ETA.pdf` (Amrit), `visum/I001V763C926_ETA.pdf` (Max) – **de officiella ETA-dokumenten. Alla tre GRANTED, kontrollerade sida för sida.**
 - `visum/runa-visa-india.md` m.fl. – bekräftelsemejlen från Indian e-Visa, samma uppgifter.
 - `visum/status.md` – läget 7 november, skriven två dagar innan visumen beviljades. Överspelad.
-- `tickets/` – tre Air India e-tickets, bokningsreferens **9JV49A**, utfärdade 25 oktober 2026. Lästa och kontrollerade nedan.
-- Inga biljetter ut ur Indien, inga försäkringsbrev, inga hotellbokningar.
+- `tickets/` – sex Air India e-tickets: bokning **9JV49A** (Stockholm–Mumbai, utfärdad 25 okt 2026) och bokning **9Z93PV** (Mumbai–Colombo, utfärdad 19 dec 2026). Lästa och kontrollerade nedan.
+- `insurance/S40332_4699pdf.pdf` – Runas Folksam-resebevis, läst. Amrits bevis kommer som PDF; Max ordnar sitt eget.
+- Ingen hemresa Colombo–Stockholm bokad än; boendet i Panchgani är ordnat men adressen finns inte i mappen.
 
 **Kontrollerade passuppgifter (från passkopiorna):**
 
@@ -44,7 +45,7 @@ Jag har gått igenom `/indien-trip`:
 | Amrit | BRAR / AMRIT INGEBORG | AB0670674 | 1972-10-01 | 2031-10-07 |
 | Max | BRAR / MAX ANUP SINGH | AB0664889 | 1970-09-07 | 2031-10-08 |
 
-Alla tre har giltiga pass med god marginal efter hemkomst 7 april 2027 (Runa knappt 10 månader, övriga 4,5 år). Passen behöver alltså **inte** förnyas före resan. Runa bör förnya sitt efter hemkomsten.
+Alla tre har giltiga pass med god marginal efter hemkomst 6 april 2027 (Runa knappt 10 månader, övriga 4,5 år). Passen behöver alltså **inte** förnyas före resan. Runa bör förnya sitt efter hemkomsten.
 
 **Biljetterna till Indien (i `tickets/`):**
 
@@ -61,36 +62,50 @@ Alla tre har giltiga pass med god marginal efter hemkomst 7 april 2027 (Runa kna
 - **Platser:** 50H, 50J och 50K ligger bredvid varandra på AI130. På BA779 är ingen plats vald än.
 - **Namnen stämmer** med passen (efternamn först, som passen). Titlarna MRS/MS/MR spelar ingen roll. Biljetten visar bara tilltalsnamn och efternamn – "BRAR RUNA" i stället för "BRAR RUNA KRISTINA". Det är normalt och accepteras; mellannamn utelämnas rutinmässigt.
 
-Två saker i biljettvillkoren som måste hanteras:
+**Betalning:** alla resor är betalda med Runas Nordea Debit-kort, och hon har kortet med sig. Någon kortkopia behövs inte.
 
-1. **Kortet som betalade biljetten ska visas vid incheckningen.** Air India skriver att om kortinnehavaren inte är resenär ska resenären ha en egenhändigt signerad kopia av kortets båda sidor, med CVV överstruket, plus resenärernas namn och resans rutt. Utan det får Air India neka ombordstigning. Kontrollera vem som betalade och lägg kopian i dokumentmappen.
-2. **Bytet i London sker airside**, terminal 5 till terminal 2. Med en genomgående biljett och bagage checkat hela vägen till Mumbai passerar de inte brittisk passkontroll och behöver ingen UK ETA. Följ skyltarna *Flight Connections*. Skulle bagaget av någon anledning inte checkas igenom måste de passera passkontroll – och då krävs UK ETA. Det är värt att veta, inte att ansöka i onödan.
+**Bytet i London sker airside**, terminal 5 till terminal 2. Med en genomgående biljett och bagage checkat hela vägen till Mumbai passerar de inte brittisk passkontroll och behöver ingen UK ETA. Följ skyltarna *Flight Connections*. Skulle bagaget av någon anledning inte checkas igenom måste de passera passkontroll – och då krävs UK ETA. Det är värt att veta, inte att ansöka i onödan.
+
+**Biljetterna Mumbai–Colombo (i `tickets/`):**
+
+| Person | Passagerare på biljetten | Biljettnummer | Plats |
+|---|---|---|---|
+| Runa | BRAR RUNA MRS | 098 2188968636 | 19A |
+| Amrit | BRAR AMRIT MS | 098 2188968634 | 19C |
+| Max | BRAR MAX MR | 098 2188968635 | 19B |
+
+- **Rutt:** Mumbai T2 05:20 → Colombo Bandaranaike 07:55, AI2278, 11 mars 2027. Bokning **9Z93PV**, utfärdad 19 december 2026 (indisk tid).
+- **Detta är biljetten ut ur Indien.** Därmed är kravet på vidarebiljett uppfyllt för incheckningen i Stockholm och för immigrationen i Mumbai.
+- **Tidig morgonflygning.** Avgång 05:20 innebär att de ska vara på flygplatsen i Mumbai senast **02:30** natten till 11 mars. De måste övernatta i Mumbai natten 10–11 mars och boka transfer i förväg.
+- **Bagage:** 40 kg per person.
+- **Platser:** 19A, 19B och 19C bredvid varandra; Runa har fönsterplatsen 19A.
+- **Villkor:** "NON-END / CHANGE CANCELLATION / NO-SHOW PENALTY MAY APPLY" – ändring och avbokning går, men mot avgift. Inte fullt återbetalningsbar.
+- **Ingen hemresa** Colombo → Stockholm finns i bokningen. Den är fortfarande ogjord.
 
 ---
 
-## 2. P0 – klart inom 72 timmar (14–17 december)
+## 2. P0 – det som återstår (19–23 december)
 
-### 2.1 Boka utresa från Indien och hemresa från Sri Lanka
+### 2.1 Utresa ur Indien är klar – hemresan från Sri Lanka bokas i januari–februari
 
-Detta är nummer ett. Indiens officiella visumportal anger att resenären ska ha **returbiljett eller vidarebiljett** och tillräckliga medel för vistelsen. I praktiken är det flygbolagets incheckning som kontrollerar det hårdast: utan en biljett ut ur Indien kan de neka ombordstigning i Stockholm, eftersom bolaget får ta dem tillbaka på egen bekostnad om Indien nekar inresa. Sri Lankas ETA kräver dessutom uttryckligen en bekräftad returbiljett.
+Mumbai → Colombo (AI2278, 11 mars 05:20–07:55) är bokad i bokning **9Z93PV**. Därmed är den stora öppna punkten löst: de har en biljett ut ur Indien, kravet på retur- eller vidarebiljett för incheckningen i Stockholm och migrationen i Mumbai är uppfyllt, och de lämnar Indien efter 77 dagar – väl inom 90-dagarsgränsen.
 
-Biljetten i `tickets/` är en **enkelbiljett** Stockholm–Mumbai. Det finns alltså ingenting i bokningen som visar hur de lämnar Indien – och det är precis den kontrollen som görs vid disken på Arlanda på julafton.
+**Planen för hemresan:** Colombo → Stockholm 6 april 2027 bokas i januari 2027 av Peter från Sverige. Det går bra – biljetten behöver inte köpas i Indien. Att söka Sri Lanka-ETA i samband med det är också rätt, eftersom ETA:n kräver biljettnummer för in- och utresa och inte får sökas för tidigt.
 
-**Boka:**
+**Datum:** 6 april 2027 är valt. Sri Lanka-ETA:n ger 30 dagar från ankomst 11 mars, så dag 30 är 9 april. Hemresa 6 april är dag 27 – **tre dagars marginal** mot overstay.
 
-1. **Mumbai → Colombo, 10 mars 2027** (eller 17–20 mars, se avsnitt 6).
-2. **Colombo → Stockholm, 7 april 2027.**
+**Betalning:** boka på Runas Nordea Debit-kort – hon har kortet med sig, så någon kortkopia behövs inte.
 
-**Krav på bokningen:**
+**Krav på hemresan:**
 
-- Ombokningsbar och återbetalningsbar, som status.md säger.
-- Namnen exakt som i passen: `BRAR / RUNA KRISTINA`, `BRAR / AMRIT INGEBORG`, `BRAR / MAX ANUP SINGH`. Inga smeknamn, inga förkortningar.
+- Ombokningsbar och återbetalningsbar.
+- Namnen exakt som i passen: `BRAR / RUNA KRISTINA`, `BRAR / AMRIT INGEBORG`, `BRAR / MAX ANUP SINGH`.
 - Passnummer och födelsedatum inlagda i bokningen (API-uppgifter).
-- Bagage: kontrollera att 2 incheckade väskor per person ingår på alla ben, eller köp till.
-- Sittplatser: tre tillsammans, gärna gång/benutrymme för Runa.
-- Betala på Runas kort enligt status.md – men kontrollera först att kortet fungerar utomlands och att banken inte spärrar vid tre samtidiga köp.
+- Bagage: minst en incheckad väska per person, gärna två.
+- Sittplatser: tre tillsammans.
+- Betala med Runas Nordea Debit-kort – hon har det med sig.
 
-**Spara direkt:** bokningsnummer, e-ticketnummer, tider och terminaler i en anteckning. De ska in i avsnitt 2 i `resepack.md`.
+**När hemresan är bokad:** fyll i bokningsnummer och tider i `resepack.md` avsnitt 2, lägg en kopia av biljetten i `tickets/` och sök Sri Lanka-ETA (avsnitt 4.1).
 
 ### 2.2 Visumen – klara och kontrollerade
 
@@ -104,7 +119,7 @@ Alla tre är **GRANTED** och de officiella ETA-dokumenten ligger i `visum/`:
 
 **Kontrollerat sida för sida mot passen:** status GRANTED, foto, namn, passnummer, födelsedatum och kön stämmer för alla tre. Giltigheten räcker till 8 november 2027, alltså sju månader efter hemresan. De två visumrisker jag flaggade tidigare – namnet utan BRAR och gamla passnummer – är därmed avskrivna.
 
-**Kvar att göra, senast 17 december:**
+**Kvar att göra – omgående (skulle vara klart 17 december):**
 
 1. **Skriv ut två exemplar i färg per person.** Dokumentet är två sidor; skriv ut båda. Ett exemplar i handbagaget, ett i det incheckade bagaget.
 2. Spara PDF:erna i telefonen också – de fungerar offline.
@@ -112,7 +127,7 @@ Alla tre är **GRANTED** och de officiella ETA-dokumenten ligger i `visum/`:
 
 **Tre saker som står i visumtexten och som påverkar resan:**
 
-- **"Continuous stay in India on each entry should not exceed 90 days"** – visumet bekräftar självt den 90-dagarsgräns som ger sista dagen 24 mars 2027. Deras 76 dagar är alltså säkra.
+- **"Continuous stay in India on each entry should not exceed 90 days"** – visumet bekräftar självt den 90-dagarsgräns som ger sista dagen 24 mars 2027. Deras 77 dagar är alltså säkra.
 - **"Activities Permitted: Meeting Friends/Relatives"** – syftet är att besöka släkt och vänner, inte "tourism". Säg det vid immigration. e-visumet får inte användas för arbete, NGO-verksamhet, journalistik eller mission.
 - **ETA är inget papper som klistras in i förväg.** Stämpeln sätts i passet vid första ankomsten, och då måste ETA-utskriften finnas med. Biometri tas på plats – på Mumbai finns automatiska kiosker före immigrationsdisken.
 
@@ -120,31 +135,34 @@ Dokumentet säger också uttryckligen att **ändrat namn eller passnummer gör E
 
 Om något ändå skulle vara fel: `indian-evisa@gov.in` eller +91 82 7808 7808.
 
-### 2.3 Teckna reseförsäkring
+### 2.3 Reseförsäkring – Folksam
 
-Resan är 105 dagar. Reseskyddet i en vanlig hemförsäkring gäller oftast bara 45 dagar, så en separat försäkring är nödvändig hela vägen.
+Resan är 104 dagar (24 dec–6 apr). Reseskyddet i hemförsäkringen täcker de första 45 dagarna (24 dec–6 feb). Dag 46–104 täcks av **extra resedagar** (förlängd reseförsäkring). ERV/ERGO används inte.
 
-**Teckna ERV Plus (Europeiska ERV / ERGO) för 24 dec 2026 – 7 apr 2027, alla tre:**
+**Läget 22 december:**
 
-- Ingen övre åldersgräns – bekräftat på erv.se. Runa på 84 år kan tecknas.
-- Kan tecknas för resor upp till 365 dagar.
-- **Sjukdom och olycksfall ingår automatiskt vid resor över 45 dagar.** För de första 45 dagarna vilar skyddet på hemförsäkringen – kontrollera därför att alla tre har en hemförsäkring som gäller utomlands. Saknas den: köp till momentet "Sjukdom/olycksfall från dag 1".
-- Destination: Indien **och** Sri Lanka.
+| Person | Läge | Kvar |
+|---|---|---|
+| Runa | Folksam. Resebevis finns i `insurance/S40332_4699pdf.pdf` (försäkringsnummer `PL-HBO0003734017`). Förlängning betalas idag 22 dec. | Spara orderbekräftelsen som visar slutdatumet – minst 6 april. |
+| Amrit | Folksam hemförsäkring + extra resedagar, förlängd till 11 april. | Få beviset som PDF idag. |
+| Max | Okänt bolag – ringer själv idag och förlänger till 11 april. | Få beviset skickat idag. |
 
-**Tre saker att få skriftligt innan du betalar:**
+**Viktigt om Folksams Resebevis:** det innehåller inga datum. Det visar försäkringsnummer och försäkringstagare, men varken resans period eller att förlängningen ingår. Det behövs därför **också** en orderbekräftelse, ett försäkringsbesked eller en faktura för förlängningen som visar att den gäller från dag 46 (7 februari) till minst 6 april. Lägg båda dokumenten i dokumentmappen.
 
-1. Att Runas eventuella pågående sjukdomar och mediciner omfattas. ERV skriver själva att man bör kontrollera detta vid pågående hälsotillstånd.
-2. Att försäkringen gäller hela 105-dagarsresan utan glapp.
-3. **Avbeställningsskydd:** biljetterna till Indien betalades 25 oktober, så tvådygnsfönstret är sedan länge stängt – räkna inte med att kunna teckna det för dem. För de nya biljetterna (Mumbai–Colombo, Colombo–Stockholm): teckna avbeställningsskydd i direkt anslutning till köpet.
+**Kontrollera på alla tre:**
 
-**Spara:** försäkringsnummer, försäkringsbrev och försäkringskort. Larmnummer: **ERGO Alarm +46 770 456 920** (dygnet runt). För Indien och Sri Lanka finns dessutom Euro-Center Bangkok, **+66 2569 0229**, öppet dygnet runt, med svensk-, hindi- och punjabitalande personal.
+1. **Slutdatumet** på förlängningen är minst 6 april (gärna 11 april).
+2. **Betalningen är gjord.**
+3. **Hemförsäkringen är giltig hela resan** – annars gäller inte förlängningen.
+4. Namn, försäkringsnummer och larmnummer stämmer.
 
-### 2.4 Runa, 84 år – tre extra kontroller
+**Folksam – användbara uppgifter:**
 
-1. **Läkarbesök före avresa.** Lång resa, värme och 105 dagar borta. Be om ett intyg "fit to fly" och en genomgång av medicinerna för hela perioden.
-2. **Resdagen är lång:** 15 timmar från Arlanda till Mumbai, med ett terminalbyte i London. Planera medicinerna efter klockan, drick vatten och rör på benen under flyget.
-2. **Flygbolaget:** boka assistans (WCHR eller WCHS) för alla flygben, även mellanlandningar. Det är gratis och gör immigration, baggage och gater mycket enklare. Be också om plats nära toalett med benutrymme.
-3. **Hemförsäkringen:** kontrollera att den gäller utomlands i 45 dagar och att den inte har en åldersgräns som slår ut Runa.
+- **Larm: SOS International +46 8 13 60 60**, dygnet runt. Kontakta dem innan operation, omfattande vård eller sjukhusvistelse utomlands.
+- Förlängd reseförsäkring ("extra resedagar") tecknas på Folksam 0771-950 950 och måste vara tecknad och betald innan dag 45 passerat.
+- Självrisk 1 800 kr per skadetillfälle (900 kr med Hemförsäkring Stor). Akut tandvård högst 3 000 kr.
+
+**Försäkringsbevis:** Runa utskrivet, Amrit som PDF, Max ordnar sitt eget. Alla tre ska ha beviset i dokumentmappen och i telefonen. Se `insurance/status.md`.
 
 ---
 
@@ -154,8 +172,8 @@ Resan är 105 dagar. Reseskyddet i en vanlig hemförsäkring gäller oftast bara
 
 Adress krävs i Indiens e-Arrival card och i Sri Lanka-ETA. Boka därför:
 
-- **Mumbai, första nätterna** (ankomst 25 dec 11:40, juldagen – boka transfer i förväg, flygplatstaxi eller hotellets pickup).
-- **Sri Lanka:** adress och telefon till boendet eller värdfamiljen kring bröllopet.
+- **Panchgani, Maharashtra:** de blir hämtade på Mumbais flygplats 25 december och åker direkt till boendet. Fyll i adress och telefon – behövs för Indiens e-Arrival card.
+- **Sri Lanka:** boendet ordnas från Indien. Adress och telefon behövs när Sri Lanka-ETA:n söks i februari.
 
 ### 3.2 Indiens e-Arrival card
 
@@ -167,11 +185,9 @@ Adress krävs i Indiens e-Arrival card och i Sri Lanka-ETA. Boka därför:
 
 ### 3.3 Medicin och hälsa
 
-- **105 dagars medicinförråd**, i originalförpackning med apotekets etikett.
-- **Läkarens brev på engelska** som listar alla läkemedel, dos och att de är för personligt bruk. Detta är vad tullen i både Indien och Sri Lanka tittar på.
+- **Medicin för hela resan (104 dagar)**, i originalförpackning med apotekets etikett.
 - **Reseapotek:** febernedsättande, vätskeersättning, magmedicin, antihistamin, plåster, solskydd, myggmedel med DEET.
-- **Vaccinationer:** boka tid hos vaccinationsmottagning i veckan. Typiskt för Indien/Sri Lanka: hepatit A, tyfoid, stelkramp/difteri. Rabies och japansk encefalit om de ska till landsbygd. Malariamedicin endast om de ska till riskområden – Mumbai och Goa är lågrisk.
-- Kontrollera att ingen medicin är **reglerad** i Indien eller Sri Lanka (vissa starka smärtstillande och sömnmedel). Apoteket eller läkaren kan svara.
+- Kontrollera att ingen medicin är **reglerad** i Indien eller Sri Lanka (vissa starka smärtstillande och sömnmedel).
 - Myggskydd är viktigt: dengue finns året runt i Sri Lanka.
 
 ### 3.4 Pengar, telefon, el
@@ -179,13 +195,13 @@ Adress krävs i Indiens e-Arrival card och i Sri Lanka-ETA. Boka därför:
 - **Meddela banken** att korten ska användas i Indien och Sri Lanka, annars kan de spärras.
 - Ta med **två kort per person** från olika system (Visa och Mastercard) plus lite kontanter i USD som reserv.
 - Indien är fortfarande delvis kontantdrivet. Sri Lanka också utanför turistorterna.
-- **eSIM eller roaming** före avresa. Ett indiskt fysiskt SIM kräver ID och adress och tar tid – undvik på en kort ankomst.
+- **eSIM:** Max och Runa har indiskt eSIM installerat; det fungerar även i Sri Lanka med ny dataplan. Undvik svensk roaming. Instruktioner finns i `resepack.md` avsnitt 7.
 - **Adapter:** Indien typ C/D/M, Sri Lanka typ D/G, 230 V. En universaladapter per rum räcker.
 - Tidszon: Indien och Sri Lanka ligger **4,5 timmar före** Sverige på vintern.
 
 ### 3.5 Kopior och dokumentmapp
 
-Gör **två papperskopior** av varje persons pass, visum, biljett, försäkringsbrev och vaccinationskort:
+Gör **två papperskopior** av varje persons pass, visum, biljett och försäkringsbevis:
 
 - En uppsättning i handbagaget.
 - En uppsättning i det incheckade bagaget.
@@ -197,17 +213,17 @@ Lägg allt i en mapp per person, med namnet på utsidan. Det är den mappen de s
 
 Ring Air India (eller British Airways för första sträckan) och fixa:
 
-- **Assistans för Runa** (WCHR eller WCHS) på alla tre sträckor, inklusive terminalbytet på Heathrow. Det finns ingen assistansbokning på biljetten idag.
-- **Platser på BA779** Stockholm–London. På AI130 sitter de redan tillsammans (50H, 50J, 50K), men på BA779 är ingen plats vald. Notera också att Runa har **50J**, som är mittplatsen i tresätet – på en 9 h 40 min-flight är det värt att flytta henne till gångplatsen 50H eller fönstret 50K och låta Max och Amrit ta de andra två.
+- **Platser på BA779** Stockholm–London. På AI130 sitter de redan tillsammans (50H, 50J, 50K), men på BA779 är ingen plats vald.
 - **Genomgående bagage** till Mumbai. Säg uttryckligen vid incheckningen att väskorna ska checkas hela vägen ("through-checked to BOM") så att de inte behöver hämtas i London.
 - **Måltid på BA779.** Vegansk måltid är bekräftad på AI130 men inte på den korta sträckan till London.
-- **Kortet som betalade biljetten** – se avsnitt 1. Det är Air Indias eget krav och kan leda till nekad ombordstigning.
 
 **Tider:**
 
-- Var på Arlanda **senast 12:00** (tre timmar före). Det är julafton, och Runa ska ha assistans.
-- Bytet i London är 3 h 45 min, terminal 5 → terminal 2, airside. Det är god marginal – men gå direkt till *Flight Connections* och sitt inte ner på vägen.
-- Landning Mumbai 11:40, terminal 2. Räkna med 1–1,5 timme genom immigration och bagage.
+- Var på Arlanda **senast 12:00** (tre timmar före). Det är julafton.
+- Bytet i London är 3 h 45 min, terminal 5 → terminal 2, airside. Gå direkt till *Flight Connections*.
+- Landning Mumbai 11:40, terminal 2. Räkna med 1–1,5 timme genom immigration och bagage. Hämtning på flygplatsen och färd till Panchgani.
+
+**Betalning:** alla resor är betalda med Runas Nordea Debit-kort och hon har det med sig.
 
 ---
 
@@ -215,7 +231,9 @@ Ring Air India (eller British Airways för första sträckan) och fixa:
 
 ### 4.1 Sri Lanka-ETA
 
-Sök för alla tre på `eta.gov.lk`. **Gör det 1–20 februari, inte i januari.** ETA måste användas inom tre månader från utfärdandet, och de reser in 10 mars – en ETA från början av januari ger onödigt lite marginal. Ansökningen kräver dessutom biljettnummer för in- och utresa, så den kan inte göras förrän flygen är bokade.
+Sök för alla tre på `eta.gov.lk` – det går bra att göra från Sverige för deras räkning. **Gör det 1 februari – 1 mars, efter att hemresan är bokad.** ETA måste användas inom tre månader från utfärdandet, och de reser in 11 mars; en ETA från början av januari ger onödigt lite marginal. Ansökningen kräver dessutom biljettnummer för både in- och utresa, så den kan inte göras förrän Colombo → Stockholm är bokad.
+
+Uppgifter som behövs för varje ansökan: passuppgifter (nummer, födelseort, giltighet), ankomstflyget (AI2278, 11 mars), hemflyget med bokningsnummer, adress och telefon i Sri Lanka, e-post och telefon.
 
 Vad som gäller:
 
@@ -224,13 +242,13 @@ Vad som gäller:
 - **Passet måste vara giltigt 6 månader från ankomst** – alla tre klarar det.
 - Kräver bekräftad returbiljett och tillräckliga medel.
 - **Avgiften:** den fria 30-dagars-ETA:n för svenskar gällde enligt gazetten 25 maj – 24 november 2026. Kontrollera på eta.gov.lk vad som gäller i februari och budgetera **50 USD per person** om avgiften är tillbaka.
-- Skriv ut godkännandet. Det står ett sista inresedatum på det – kontrollera att det ligger efter 10 mars.
+- Skriv ut godkännandet. Det står ett sista inresedatum på det – kontrollera att det ligger efter 11 mars.
 
-**Räkna noga:** ankomst 10 mars = dag 1. Dag 30 är **8 april**. De flyger hem 7 april, alltså dag 29. Det är **en dags marginal**. Se avsnitt 6.
+**Räkna noga:** ankomst 11 mars = dag 1. Dag 30 är **9 april**. De flyger hem 6 april, alltså dag 27. Det är **tre dagars marginal**. Se avsnitt 6.
 
 ### 4.2 Bröllopet 24 mars
 
-- De landar i Sri Lanka 14 dagar före bröllopet – god buffert.
+- De landar i Sri Lanka 13 dagar före bröllopet – god buffert.
 - Kläder och gåva måste med från Sverige; det är svårt att handla på plats i rätt tid.
 - Bekräfta datum, plats och boende med värdfamiljen nu, så att adressen kan användas i ETA:n.
 
@@ -244,48 +262,51 @@ Vad som gäller:
 
 | Vistelse | Från | Till | Dagar | Gräns | Marginal |
 |---|---|---|---|---|---|
-| Indien | 25 dec 2026 | 10 mar 2027 | 76 | 90 dagars sammanhängande vistelse (180/år) | 14 dagar |
-| Sri Lanka | 10 mar 2027 | 7 apr 2027 | 29 | 30 dagar | **1 dag** |
-| Hela resan | 24 dec 2026 | 7 apr 2027 | 105 | — | — |
+| Indien | 25 dec 2026 | 11 mar 2027 | 77 | 90 dagars sammanhängande vistelse (180/år) | 13 dagar |
+| Sri Lanka | 11 mar 2027 | 6 apr 2027 | 27 | 30 dagar | **3 dagar** |
+| Hela resan | 24 dec 2026 | 6 apr 2027 | 104 | — | — |
 
-**Indien:** 76 dagar ligger under både 90-dagarsgränsen per vistelse och 180-dagarsgränsen per kalenderår. Båda gränserna står uttryckligen i visumet. e-visumet kan inte förlängas, så den yttersta gränsen är **24 mars 2027** – samma dag som bröllopet. Det är därför 10 mars är rätt datum att lämna Indien: det ger två veckors luft före både gränsen och bröllopet. Kontrollera ändå att stämpeln i passet vid ankomsten medger 90 dagar.
+**Indien:** 77 dagar ligger under både 90-dagarsgränsen per vistelse och 180-dagarsgränsen per kalenderår. Båda gränserna står uttryckligen i visumet. e-visumet kan inte förlängas, så den yttersta gränsen är **24 mars 2027** – samma dag som bröllopet. Att de lämnar 11 mars ger 13 dagars luft före både gränsen och bröllopet. Kontrollera ändå att stämpeln i passet vid ankomsten medger 90 dagar.
 
-**Sri Lanka:** här är marginalen bara en dag. Det är den enda riktigt tunna punkten i hela planen.
-
----
-
-## 6. Beslutspunkt: 10 mars eller senare?
-
-Eftersom Mumbai–Colombo inte är bokad ännu kan datumet fortfarande väljas. Tre alternativ:
-
-| Avresa Mumbai | Dagar i Sri Lanka | Före bröllopet | Marginal till 30-dagarsgränsen |
-|---|---|---|---|
-| 10 mars | 29 | 14 dagar | 1 dag |
-| 17 mars | 22 | 7 dagar | 8 dagar |
-| 20 mars | 19 | 4 dagar | 11 dagar |
-
-Indien tillåter vistelse till 24 mars, så alla tre alternativen är lagliga. **Rekommendation:** om inget binder dem till 10 mars – boka 17 mars. De förlorar sju dagar i Indien men vinner sju dagars marginal mot Sri Lankas 30-dagarsgräns, vilket är värt mycket om hemflyget 7 april skulle ställas in eller försenas. Bind dem inte vid 10 mars enbart av gammal vana.
-
-Om de vill behålla 10 mars: välj 6 april som hemresedatum i stället, eller acceptera att en inställd flight 7 april kan leda till overstay.
+**Sri Lanka:** tre dagars marginal med hemresa 6 april. Se avsnitt 6.
 
 ---
 
-## 7. Kalender 14–25 december
+## 6. Bokat: 11 mars – vad det innebär
+
+Mumbai → Colombo 11 mars är bokat och kan inte väljas om längre. Det ger:
+
+| | Värde |
+|---|---|
+| Dagar i Sri Lanka | 27 |
+| Dagar före bröllopet | 13 |
+| Marginal till 30-dagarsgränsen (dag 30 = 9 april) | 3 dagar |
+| Marginal till Indiens 90-dagarsgräns (24 mars) | 13 dagar |
+
+**Det tidiga flyget är den praktiska konsekvensen.** Avgång 05:20 från Mumbai T2 betyder incheckning senast omkring 02:30 natten 10–11 mars. De behöver:
+
+- Övernatta i Mumbai natten 10–11 mars, nära flygplatsen.
+- Boka transfer i förväg – mitt i natten är det svårt att få tag i taxi.
+- Checka in online dagen innan och lägga fram pass, ETA och hemresebiljetten.
+
+**Hemresan:** 6 april är vald – tre dagars marginal mot 30-dagarsgränsen. Den bokas i januari av Peter från Sverige. Vill de ha ännu mer marginal kan hemresan läggas 5 april (fyra dagar), men 6 april räcker. Att ändra Mumbai–Colombo till 17–20 mars går, men mot avgift och bara om de har skäl att stanna längre i Indien.
+
+12 mars till 24 mars är 13 dagar i Sri Lanka före bröllopet. Det är gott om tid för att hinna landa, vänja sig vid värmen och hjälpa till.
+
+---
+
+## 7. Kalender 22–25 december
+
+Sakerna som skulle vara klara innan (ETA-utskrifter, medicin, packning) går inte att fixa på julafton – kontrollera att de är gjorda.
 
 | Dag | Vad |
 |---|---|
-| **mån 14** | Visumen är klara. Skriv ut ETA i färg, två exemplar per person. Kontrollera biljetten 9JV49A. |
-| **tis 15** | Boka Mumbai–Colombo och Colombo–Stockholm. Ring Air India: assistans, platser på BA779, genomgående bagage. |
-| **ons 16** | Teckna ERV Plus för alla tre. Beställ läkartid och vaccinationstid. |
-| **tor 17** | Läkarbesök. Sista dag att rätta eventuella ETA-fel. |
-| **fre 18** | Apotek: 105 dagars medicin + reseapotek. Kopior, dokumentmappar och kortkopia. **Sista vardagen före jul för myndighetskontakter.** |
-| **lör 19** | Boka boende i Mumbai och bekräfta adress i Sri Lanka. Registrera på UD:s svensklistan. |
-| **sön 20** | Packa. Skriv ut `resepack.md` i fyra exemplar (ett per person + ett reserv). |
-| **mån 21** | Sista kontrollen: incheckningstestet i avsnitt 8. |
-| **tis 22** | e-Arrival card för alla tre, tidigast kl 07:10 svensk tid. |
+| **tis 22 (idag)** | **Betala Runas förlängning.** Få in Amrits och Max bevis (PDF). e-Arrival card för alla tre, tidigast kl 07:10 svensk tid. Fyll i adressen i Panchgani. |
 | **ons 23** | e-Arrival bekräftad och utskriven. Checka in online. Väskorna klara. |
 | **tor 24** | På Arlanda senast 12:00. Avresa 15:00 via London. |
-| **fre 25** | Landning Mumbai 11:40. Immigration, bagage, förbokad transfer. |
+| **fre 25** | Landning Mumbai 11:40, terminal 2. Hämtas på flygplatsen och åker till Panchgani. |
+
+**Januari:** Peter bokar Colombo → Stockholm 6 april. **1 februari–1 mars:** Sri Lanka-ETA för alla tre. **Amrit och Max:** förlängningarna till 11 april ska vara klara med bevis.
 
 ---
 
@@ -296,8 +317,7 @@ Om de kan lägga fram dessa saker på Arlanda är resan genomförbar:
 1. **Pass** – alla tre, giltiga, med minst två tomma sidor.
 2. **ETA utskriven** – den officiella PDF:en, med rätt namn och passnummer.
 3. **Biljett ut ur Indien** – Mumbai → Colombo, bekräftad och betald.
-4. **Försäkringsbevis** – ERV Plus, med larmnummer.
-5. **Kortkopia** – om någon annan än resenärerna betalade biljetten.
+4. **Försäkringsbevis** – giltigt 24 dec–6 apr, Indien och Sri Lanka, med larmnummer. Runa utskrivet, Amrit som PDF, Max ordnar sitt eget.
 
 Kan de inte det – åtgärda innan 24 december. Inget av detta går att lösa på flygplatsen.
 
@@ -307,15 +327,16 @@ Kan de inte det – åtgärda innan 24 december. Inget av detta går att lösa p
 
 | Risk | Sannolikhet | Konsekvens | Åtgärd |
 |---|---|---|---|
-| Nekad ombordstigning – ingen biljett ut ur Indien | Medel/hög | Resan stoppas på julafton | Boka 15–16 dec |
-| ETA:n inte utskriven | Låg | Krångel vid incheckning | Skriv ut i färg senast 17 dec |
-| Kortet kan inte visas vid incheckning | Medel | Nekad ombordstigning | Kortkopia enligt avsnitt 1 |
+| **Ingen hemresa bokad från Sri Lanka än** | Medel | Ingen biljett hem, ETA kan inte sökas | Peter bokar 6 april i januari, senast före 1 feb |
+| **Runa: förlängningen betalas inte / datumbevis saknas** | Medel | Oskyddad från 7 feb | Betala 22 dec; spara orderbekräftelsen |
+| **Amrit/Max bevis saknas hos dig** | Låg | Svårt visa täckning | Få bevisen (PDF) idag |
+| **Folksams Resebevis saknar datum** | Medel | Svårt att visa täckning dag 46–104 | Spara orderbekräftelse/försäkringsbesked |
+| ETA:n inte utskriven | Låg | Krångel vid incheckning | Skriv ut i färg omgående |
 | Missad anslutning i London | Låg | Försenad ankomst | Genomgående biljett; gå direkt till Flight Connections |
-| Ingen assistans bokad för Runa | Medel | Tufft byte i London | Boka WCHR/WCHS 15 dec |
-| Sri Lanka-overstay vid flightstörning | Låg | Böter, inreseförbud | Välj 17 mars, eller välj 6 april som hemresa |
-| Runa blir sjuk | Medel | Allvarligt | Försäkring, läkarbesök, assistans |
+| Sri Lanka-overstay vid flightstörning | Låg | Böter, inreseförbud | Hemresa 6 april; förläng före dag 30 om något ändras |
+| Någon blir sjuk | Medel | Allvarligt | Försäkring, kontakta SOS International |
 | Julstängt hos myndigheter och apotek | Hög | Går inte att fixa | Allt klart 18 dec |
-| Ingen adress till e-Arrival/ETA | Medel | Krångel vid inresa | Boka boende 19 dec |
+| Ingen adress till e-Arrival/ETA | Medel | Krångel vid inresa | Fyll i adressen i Panchgani idag |
 | Kortet spärras utomlands | Medel | Kontantlös | Meddela banken, ta två kort |
 
 ---
@@ -325,8 +346,7 @@ Kan de inte det – åtgärda innan 24 december. Inget av detta går att lösa p
 **Akut**
 - Indien: **112** (polis, ambulans, brand)
 - Sri Lanka: **119** polis, **1990** ambulans (Suwa Seriya, gratis), **1912** turisthotline
-- Försäkring: **ERGO Alarm +46 770 456 920** (dygnet runt)
-- Försäkringens servicekontor för Indien/Sri Lanka: **+66 2569 0229** (Euro-Center Bangkok, dygnet runt)
+- Försäkring (Folksam): **SOS International +46 8 13 60 60** (dygnet runt)
 - UD:s konsulära jour: **+46 8 405 50 05**
 
 **Sverige på plats**
@@ -342,11 +362,13 @@ Kan de inte det – åtgärda innan 24 december. Inget av detta går att lösa p
 
 ## 11. Öppna frågor att fylla i
 
-- [ ] **Vem betalade biljetten?** Om det inte var en av resenärerna behövs en signerad kortkopia – se avsnitt 1.
-- [ ] Stämmer passnumren i bokningen 9JV49A med de nya passen? De syns inte på biljetten, så kontrollera i Air Indias bokning.
-- [ ] Var bor de första nätterna i Mumbai? Adress och telefon.
-- [ ] Vilken adress och kontakt gäller i Sri Lanka?
-- [ ] Har alla tre en hemförsäkring som gäller utomlands i 45 dagar?
+- [ ] Stämmer passnumren i bokningarna 9JV49A och 9Z93PV med de nya passen? De syns inte på biljetten, så kontrollera i Air Indias bokning.
+- [ ] Vilket slutdatum står på Runas förlängning – minst 6 april? Be om orderbekräftelsen.
+- [ ] Vilket bolag och nummer har Max försäkring? Har han förlängt till 11 april?
+- [ ] Har Amrit och Max skickat sina bevis (PDF)?
+- [ ] Vilken adress och telefon har boendet i Panchgani? (behövs för e-Arrival card)
+- [ ] Var övernattar de natten 10–11 mars i Mumbai? Flyget går 05:20.
+- [ ] Vilken adress och kontakt gäller i Sri Lanka? (ordnas från Indien)
 - [ ] Reser alla tre tillsammans hela vägen, eller ansluter någon senare?
 - [ ] Ska de resa runt i Indien, eller bo på ett ställe? (påverkar bagage och inrikesflyg)
 
@@ -354,14 +376,14 @@ Kan de inte det – åtgärda innan 24 december. Inget av detta går att lösa p
 
 ## 12. Källor
 
-Kontrollerat 14 december 2026:
+Kontrollerat 14–22 december 2026:
 
 - Indiens e-visum: `indianvisaonline.gov.in/evisa` – återresa/vidarebiljett, 1-årsvisum, 90 dagars sammanhängande vistelse, ej förlängningsbart. Bekräftelsemejlen i `visum/` anger 90 dagar per vistelse och 180 dagar per kalenderår.
 - Indiens e-Arrival card och allmänna inreseregler: `indianvisaonline.gov.in/earrival` och `boi.gov.in` – inom 72 timmar före ankomst.
 - Sri Lanka-ETA: `eta.gov.lk` och `immigration.gov.lk` – 30 dagar, två inresor, giltighet, returbiljett, pass 6 månader.
-- Reseförsäkring: `erv.se` – ERV Plus, ingen övre åldersgräns, resor upp till 365 dagar, sjukdom/olycksfall automatiskt över 45 dagar.
-- Kontaktuppgifter: `swedenabroad.se` (New Delhi, Mumbai, Colombo, svensklistan), `erv.se` (larmcentral), `srilanka.travel` och `1990.lk` (nödnummer).
-- Flygbiljetterna: Air India e-tickets i `tickets/`, bokning 9JV49A, utfärdade 25 oktober 2026. Rutt och villkor lästa från biljetterna.
+- Reseförsäkring, Folksam: `folksam.se/forsakringar/reseforsakring/reseforsakring-mer-an-45-dagar` – reseskydd 45 dagar i hemförsäkringen, förlängd reseförsäkring tecknas på 0771-950 950, måste vara tecknad och betald innan dag 45 passerat. Larm: SOS International +46 8 13 60 60, dygnet runt. Resebeviset för Runa läst: `insurance/S40332_4699pdf.pdf`, försäkringsnummer PL-HBO0003734017 – innehåller inga datum, därför krävs kompletterande besked för förlängningen.
+- Kontaktuppgifter: `swedenabroad.se` (New Delhi, Mumbai, Colombo, svensklistan), Folksam/SOS International (larm), `srilanka.travel` och `1990.lk` (nödnummer).
+- Flygbiljetterna: Air India e-tickets i `tickets/`. Bokning 9JV49A (Stockholm–Mumbai, utfärdad 25 oktober 2026) och bokning 9Z93PV (Mumbai–Colombo, utfärdad 19 december 2026). Rutt och villkor lästa från biljetterna.
 - Brittisk transit: `gov.uk/uk-border-control/layovers-and-transiting` – ETA krävs för transit som passerar brittisk passkontroll, inte för airside-byte.
 
 Regler ändras. Kontrollera ETA-avgiften och de indiska visumvillkoren igen i februari, före Sri Lanka-ansökan.

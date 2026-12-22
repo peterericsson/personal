@@ -1,6 +1,6 @@
 # Resepack – Indien & Sri Lanka
 
-**24 december 2026 – 7 april 2027**
+**24 december 2026 – 6 april 2027**
 
 Runa · Amrit · Max
 
@@ -18,14 +18,14 @@ Runa · Amrit · Max
 | **Ambulans – Sri Lanka** (gratis) | **1990** |
 | **Polis – Sri Lanka** | **119** |
 | Turisthotline Sri Lanka | 1912 |
-| **Försäkringens larm, dygnet runt** | **+46 770 456 920** |
-| Försäkringens kontor för Indien/Sri Lanka | +66 2569 0229 |
+| **Försäkringens larm, dygnet runt** | **numret står på försäkringsbeviset** |
+| **Folksam – SOS International** | **+46 8 13 60 60** |
 | Svensk ambassad, New Delhi | +91 11 4419 7100 |
 | Svenskt konsulat, Colombo | +94 112 307 768 |
 | Svenskt generalkonsulat, Mumbai | +91 98195 14916 |
 | UD:s jour i Stockholm | +46 8 405 50 05 |
 
-**Ring försäkringen först** om någon blir sjuk eller skadad och behöver sjukhus. De kan garantera betalningen och hänvisa till rätt sjukhus.
+**Ring försäkringen först** om någon blir sjuk eller skadad och behöver sjukhus. Numret står på försäkringsbeviset. De kan garantera betalningen och hänvisa till rätt sjukhus. Har du Folksam är larmet SOS International, **+46 8 13 60 60**.
 
 ## Tidskillnad
 
@@ -36,7 +36,7 @@ Indien och Sri Lanka ligger **4,5 timmar före** Sverige på vintern. När det �
 - Bär passet på kroppen, inte i väskan, när ni är ute.
 - Drick bara flaskvatten.
 - **Var på Arlanda senast 12:00 den 24 december.** Det är julafton och ni ska byta terminal i London.
-- **Ändra inte hemresan utan att först räkna Sri Lankas 30 dagar.** Se avsnitt 6.
+- **Ändra inte hemresan utan att först räkna Sri Lankas 30 dagar.**
 - Ring alltid försäkringen innan ni betalar ett sjukhus.
 
 ---
@@ -45,42 +45,41 @@ Indien och Sri Lanka ligger **4,5 timmar före** Sverige på vintern. När det �
 
 ## Flyg
 
-**Bokningsreferens: 9JV49A**
+**Bokningsreferenser: 9JV49A** (till Indien) · **9Z93PV** (Mumbai–Colombo)
+Hemresan bokas i januari 2027 av Peter från Sverige.
 
 | Ben | Datum | Flyg | Avgång | Ankomst |
 |---|---|---|---|---|
 | Stockholm Arlanda T2 → London Heathrow T5 | 24 dec 2026 | BA779 | 15:00 | 16:45 |
 | London Heathrow T2 → Mumbai T2 | 24–25 dec 2026 | AI130 | 20:30 | 25 dec 11:40 |
-| Mumbai → Colombo | ______ 2027 | ____________ | ________ | ________ |
-| Colombo → Stockholm | 7 apr 2027 | ____________ | ________ | ________ |
+| Mumbai T2 → Colombo | 11 mar 2027 | AI2278 | 05:20 | 07:55 |
+| Colombo → Stockholm | 6 apr 2027 | bokas i januari | | |
 
 **Biljettnummer**
 
-| Person | Biljettnummer | Plats på AI130 |
-|---|---|---|
-| Runa | 098 2182225371 | 50J (mittplats) |
-| Amrit | 098 2182225369 | 50K |
-| Max | 098 2182225370 | 50H |
-
-Runa har mittplatsen 50J. Be vid incheckningen om gångplats om det finns ledig – det är en lång flygning.
+| Person | Till Indien (9JV49A) | Plats AI130 | Mumbai–Colombo (9Z93PV) | Plats AI2278 |
+|---|---|---|---|---|
+| Runa | 098 2182225371 | 50J | 098 2188968636 | 19A |
+| Amrit | 098 2182225369 | 50K | 098 2188968634 | 19C |
+| Max | 098 2182225370 | 50H | 098 2188968635 | 19B |
 
 **Bytet i London:** ni går av i terminal 5 och flyger vidare från terminal 2. Följ de lila skyltarna **Flight Connections** – ni ska inte ut genom passkontrollen och behöver inte hämta bagaget. Det tar 60–90 minuter. Ni har 3 timmar och 45 minuter på er.
 
-**Bagage:** två incheckade väskor per person ingår hela vägen till Mumbai. Säg i disken på Arlanda att väskorna ska checkas hela vägen till Mumbai.
+**Bagage:** två incheckade väskor per person ingår Stockholm–Mumbai, och 40 kg per person på Mumbai–Colombo. Säg i disken på Arlanda att väskorna ska checkas hela vägen till Mumbai.
+
+**Tidig avfärd från Mumbai:** flyget till Colombo går 05:20 den 11 mars. Var på Mumbai flygplats terminal 2 senast **02:30**, alltså natten mellan 10 och 11 mars. Planera resan till Mumbai dagen innan och boka transfer i förväg.
 
 ## Boende
 
-**Mumbai, första nätterna**
-Hotell: ______________________________
-Adress: ______________________________
-Telefon: ______________________________
-Transfer bokad: ☐ ja ☐ nej
-
-**Sri Lanka**
+**Panchgani, Maharashtra, Indien**
 Boende: ______________________________
 Adress: ______________________________
 Telefon: ______________________________
-Värd / kontaktperson: __________________
+
+De blir hämtade på Mumbais flygplats 25 december och åker direkt till boendet i Panchgani.
+
+**Sri Lanka**
+Boendet ordnas från Indien.
 
 **Övriga boenden under resan**
 
@@ -95,10 +94,10 @@ Värd / kontaktperson: __________________
 | Datum | Vad |
 |---|---|
 | 24 dec 2026 | Avresa Arlanda 15:00 – var där senast 12:00 |
-| 25 dec 2026 | Landar Mumbai 11:40, terminal 2 |
-| 10 mars 2027 | Flyger Mumbai → Colombo *(ändras datumet? uppdatera även ETA)* |
+| 25 dec 2026 | Landar Mumbai 11:40, terminal 2. Hämtas och åker till Panchgani |
+| 11 mars 2027 | Flyger Mumbai → Colombo 05:20 – var på flygplatsen senast 02:30 |
 | 24 mars 2027 | **Bröllopet** |
-| 7 april 2027 | Hemresa från Colombo |
+| 6 april 2027 | Hemresa från Colombo (bokas i januari) |
 
 ---
 
@@ -110,13 +109,18 @@ Varje person ska ha **detta i handbagaget**:
 - ☐ Utskriven ETA (officiell PDF i färg, båda sidorna) – krävs vid första inresan
 - ☐ Utskriven Sri Lanka-ETA (efter februari)
 - ☐ Utskriven flygbiljett – alla ben
-- ☐ Försäkringsbevis med försäkringsnummer
-- ☐ Vaccinationskort
-- ☐ Läkarens brev om mediciner (engelska)
-- ☐ Kortkopia – om någon annan än ni betalade biljetten, se rutan nedan
+- ☐ Försäkringsbevis med försäkringsnummer:
+  - Runa: Folksam Resebevis utskrivet
+  - Amrit: PDF i telefonen/mejlen
+  - Max: ordnar sitt eget
 - ☐ Två kopior av allt ovan, en i handbagaget och en i den incheckade väskan
 
+**Alla resor är betalda med Runas Nordea Debit-kort. Hon har kortet med sig – någon kortkopia behövs inte.**
+
+Kontrollera att försäkringen gäller **hela resan 24 december–6 april** (även dag 46 och framåt), Indien och Sri Lanka, och att larmnumret stämmer. Runa och Amrit har Folksam hemförsäkring med extra resedagar; Max ordnar sitt eget. Har ni Folksam är larmet SOS International +46 8 13 60 60. **Folksams Resebevis innehåller inga datum – ha också beskedet om förlängningen (extra resedagarna) till hands.**
+
 **Skriv in försäkringsnumret här:** ______________________
+*(Runa: PL-HBO0003734017)*
 
 **Passnummer och ETA**
 
@@ -128,9 +132,7 @@ Varje person ska ha **detta i handbagaget**:
 
 ## Vid incheckningen
 
-Lägg fram pass, ETA och biljetten ut ur Indien tillsammans. Det är de tre sakerna de tittar på. Har ni dem i handen går det på en minut.
-
-**Om någon annan betalade biljetten:** Air India kräver att kortet visas. Har ni inte kortet med er behövs en kopia av kortets båda sidor, signerad av kortägaren, med säkerhetskoden (CVV) överstruken, plus namnen på resenärerna och resans rutt. Utan det kan de neka ombordstigning. Lägg den i mappen.
+Lägg fram pass, ETA och biljetten ut ur Indien tillsammans. Det är de tre sakerna de tittar på. Har ni dem i handen går det på en minut. Alla resor är betalda med Runas Nordea Debit-kort och hon har det med sig.
 
 ## Vid immigration i Mumbai
 
@@ -149,10 +151,11 @@ Säg att ni är här för att **besöka släkt och vänner** – det är vad vis
 
 ## Sjuk eller skadad
 
-1. Ring **försäkringens larm +46 770 456 920**. Dygnet runt, svenska.
+1. Ring **försäkringens larm** – numret står på försäkringsbeviset. Folksam: SOS International **+46 8 13 60 60**. Dygnet runt.
 2. Ring **112** i Indien eller **1990** i Sri Lanka om det är akut.
 3. Spara **alla kvitton** och be om läkarintyg.
 4. Betala inte ett sjukhus i förskott utan att först ha pratat med försäkringen.
+5. **Har ni Folksam:** ring SOS International innan operation, omfattande vård eller sjukhusvistelse. Annars kan ersättningen minska.
 
 ## Flyget inställt eller försenat
 
@@ -171,7 +174,7 @@ Säg att ni är här för att **besöka släkt och vänner** – det är vad vis
 
 Visa den här texten:
 
-> **We are three Swedish citizens. We need help. Please call our insurance emergency line: +46 770 456 920. Our embassy: +91 11 4419 7100.**
+> **We are three Swedish citizens. We need help. Please call our insurance emergency line: SOS International +46 8 13 60 60 (24 h). Our embassy: +91 11 4419 7100.**
 >
 > **We are not able to pay a hospital deposit before speaking to our insurance company.**
 
@@ -181,9 +184,8 @@ Visa den här texten:
 
 ## Mediciner
 
-- Ta med **för hela resan** – 105 dagar. Det går inte att räkna med att samma medicin finns på plats.
+- Ta med **för hela resan** – 24 december till 6 april. Det går inte att räkna med att samma medicin finns på plats.
 - Ha dem i **originalförpackning** med apotekets etikett.
-- Ha **läkarens brev på engelska** som listar medicin, dos och att det är för eget bruk. Utan det kan tullen beslagta dem.
 - **Alla mediciner i handbagaget**, inte i den incheckade väskan.
 - Ta med några dagars extra, om ett flyg blir försenat.
 
@@ -219,13 +221,13 @@ Dengue finns året runt i Sri Lanka. Använd myggmedel på kvällen, långa ärm
 
 ## Indien
 
-- **e-visumet kan inte förlängas.** Ni får stanna högst 90 dagar i sträck – sista dagen är **24 mars 2027**, men ni reser vidare 10 mars. Ändra inte det utan att räkna.
+- **e-visumet kan inte förlängas.** Ni får stanna högst 90 dagar i sträck – sista dagen är **24 mars 2027**, men ni reser vidare 11 mars. Ändra inte det utan att räkna.
 - Lämna Indien **innan** 90 dagar från 25 december.
 - Kontrollera att stämpeln i passet vid ankomsten medger 90 dagar.
 
 ## Sri Lanka
 
-- **30 dagar från ankomstdagen.** Anländer ni 10 mars är sista dagen **8 april**. Hemresan 7 april är dag 29 – en dags marginal.
+- **30 dagar från ankomstdagen.** Anländer ni 11 mars är sista dagen **9 april**. Hemresan 6 april är dag 27 – tre dagars marginal.
 - Vill ni stanna längre måste ni söka förlängning på `eservices.immigration.gov.lk` **före dag 30**. Det går inte på flygplatsen.
 - Överstay: 250 USD (7–14 dagar), 500 USD (över 14 dagar) och risk för inreseförbud.
 
@@ -249,11 +251,27 @@ Dengue finns året runt i Sri Lanka. Använd myggmedel på kvällen, långa ärm
 - Räkna pengarna vid växling och be om kvitto.
 - Meddela banken att ni reser – annars kan korten spärras.
 
-## Telefon
+## Telefon och eSIM
 
-- Skaffa **eSIM med data** före avresa, eller använd roaming.
-- Ladda ner **offlinekartor** för Mumbai, Colombo och de orter ni ska till.
-- Spara alla nödnummer i båda telefonerna **och** på papper.
+Max och Runa har indiskt eSIM installerat. Det fungerar även i Sri Lanka om de beställer ny surf (ny dataplan) där innan de lämnar Indien.
+
+**Så sätter ni igång det i Mumbai:**
+
+1. Låt den svenska SIM:en sitta kvar i telefonen, men **stäng av mobildata och datavandring på den** så att ni slipper dyra roamingkostnader. Den behövs för SMS-koder till BankID.
+2. Se till att det indiska eSIM:et är påslaget och välj det som **mobildata**.
+3. Slå **på datavandring för det indiska eSIM:et** – rese-eSIM kräver oftast det.
+4. Stäng av "Tillåt mobildataväxling" (iPhone) eller automatisk växling mellan SIM (Android).
+5. Efter landning: slå av och på flygplansläget om det inte ansluter direkt. Det kan ta någon minut att koppla upp mot en indisk operatör.
+6. Fungerar det inte: starta om telefonen. Undvik att köpa lokalt fysiskt SIM på flygplatsen.
+
+**Undvik egna nummer och använd WhatsApp:**
+
+- Det indiska eSIM:et är för data. Ring eller SMS:a inte från det och lämna inte ut dess nummer.
+- **WhatsApp fungerar som vanligt på ert svenska nummer** så länge ni har internet. Ni kan ringa, videosamtala och skriva med familjen hemma och med varandra utan att använda det svenska abonnemanget.
+- Be familjen höra av sig via WhatsApp.
+- Har ni inget eSIM: använd hotellets Wi-Fi och WhatsApp.
+- Använd inte den svenska SIM:ens mobildata utomlands.
+- Ladda ner **offlinekartor** för Mumbai, Colombo och orterna ni ska till.
 - Ladda telefon och powerbank varje kväll.
 
 ## El
@@ -276,51 +294,30 @@ Dengue finns året runt i Sri Lanka. Använd myggmedel på kvällen, långa ärm
 
 ---
 
-# 9. Enkla fraser
-
-| Svenska | Engelska |
-|---|---|
-| Tack | Thank you |
-| Ursäkta | Excuse me |
-| Hur mycket kostar det? | How much is it? |
-| För dyrt | Too expensive |
-| Jag behöver hjälp | I need help |
-| Ring en ambulans | Call an ambulance |
-| Ring polisen | Call the police |
-| Jag mår illa | I feel sick |
-| Jag är allergisk mot … | I am allergic to … |
-| Var är toaletten? | Where is the toilet? |
-| Jag förstår inte | I don't understand |
-| Kan du skriva det? | Can you write it down? |
-| Jag har medicin för detta | I have medicine for this |
-| Vi är svenska medborgare | We are Swedish citizens |
-
----
-
-# 10. Före avresa – bocka av
+# 9. Före avresa – bocka av
 
 - ☐ Pass giltigt och med minst två tomma sidor
 - ☐ ETA utskriven i färg – namn och passnummer kontrollerade
-- ☐ Biljett Mumbai → Colombo bokad och betald
-- ☐ Biljett Colombo → Stockholm 7 april bokad och betald
-- ☐ Reseförsäkring tecknad, bevis utskrivet
+- ☐ Biljett Mumbai → Colombo 11 mars bokad och betald
+- ☐ Biljett Colombo → Stockholm 6 april bokad och betald (bokas i januari)
+- ☐ Försäkringsbevis:
+  - ☐ Runa: Folksam Resebevis utskrivet
+  - ☐ Amrit: PDF i telefonen/mejlen
+  - ☐ Max: ordnat sitt eget
 - ☐ Försäkringsnummer ifyllt i avsnitt 3
-- ☐ Kortkopia ordnad, om någon annan betalade biljetten
-- ☐ Medicin för 105 dagar + läkarens brev på engelska
-- ☐ Vaccinationer klara och vaccinationskort med
-- ☐ Boende i Mumbai bokat, adress och telefon ifyllda
-- ☐ Adress och kontakt i Sri Lanka ifyllda
+- ☐ Medicin för hela resan
+- ☐ Boende i Panchgani bokat, adress och telefon ifyllda
+- ☐ Boende i Sri Lanka ordnat från Indien
 - ☐ Extra kopior av alla dokument, i handbagage och incheckat bagage
 - ☐ Korten meddelade till banken, två kort var
-- ☐ eSIM eller roaming klart
+- ☐ eSIM (Max och Runa) och WhatsApp klart
 - ☐ Adapter med
 - ☐ Registrerad på UD:s svensklistan, appen UD Resklar installerad
-- ☐ Assistans för Runa bokad hos flygbolaget
 - ☐ Alla nödnummer sparade i telefonerna
 
 ---
 
-# 11. Klipp ut och ha i plånboken
+# 10. Klipp ut och ha i plånboken
 
 ```
 ┌──────────────────────────────────────────────┐
@@ -331,7 +328,7 @@ Dengue finns året runt i Sri Lanka. Använd myggmedel på kvällen, långa ärm
 │  Polis Sri Lanka ................. 119       │
 │                                              │
 │  FÖRSÄKRING (dygnet runt)                    │
-│  +46 770 456 920                             │
+│  Folksam/SOS Intl .... +46 8 13 60 60        │
 │                                              │
 │  Ambassad New Delhi .... +91 11 4419 7100    │
 │  Konsulat Colombo ...... +94 112 307 768     │
